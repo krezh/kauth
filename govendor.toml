@@ -265,13 +265,13 @@ schema = 4
     go = "1.26.0"
     packages = ["golang.org/x/sync/errgroup", "golang.org/x/sync/semaphore", "golang.org/x/sync/singleflight"]
   [mod."golang.org/x/sys"]
-    version = "v0.50.0"
-    hash = "sha256-3T1I5T5pgbQBxRhN9Q2Ajvsy1kJW9WM/uddR9cOUVNA="
+    version = "v0.51.0"
+    hash = "sha256-VwpekRCcFYNHyIV2SEU1sy4ws1DkDI19wj2zzkee6Sc="
     go = "1.26.0"
     packages = ["golang.org/x/sys/plan9", "golang.org/x/sys/unix", "golang.org/x/sys/windows"]
   [mod."golang.org/x/term"]
-    version = "v0.48.0"
-    hash = "sha256-iTwcS7DeeZIc9MEPaTY4SgM0e5OVBim7xW7umCcxdkc="
+    version = "v0.49.0"
+    hash = "sha256-sLscY2+h/ovYG5AyZ3XvIsCSIOEfpn4xAf3tOF+V0dc="
     go = "1.26.0"
     packages = ["golang.org/x/term"]
   [mod."golang.org/x/text"]
