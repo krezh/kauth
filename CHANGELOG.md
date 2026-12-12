@@ -1,5 +1,23 @@
 # Changelog
 
+## [0.6.0](https://github.com/krezh/kauth/compare/0.5.0...0.6.0) (2026-12-12)
+
+
+### ⚠ BREAKING CHANGES
+
+* **deps:** Update module golang.org/x/term (v0.48.0 ➔ v0.49.0) ([#457](https://github.com/krezh/kauth/issues/457))
+
+### Features
+
+* **deps:** Update module golang.org/x/term (v0.48.0 ➔ v0.49.0) ([#457](https://github.com/krezh/kauth/issues/457)) ([3a853bc](https://github.com/krezh/kauth/commit/3a853bc0c906d9d1a244006a8a583152c80cc61a))
+
+
+### Miscellaneous Chores
+
+* **nix:** lock file maintenance flake.lock ([#460](https://github.com/krezh/kauth/issues/460)) ([c276eee](https://github.com/krezh/kauth/commit/c276eee2f20401053ab05d187788c4a542e52325))
+* **nix:** lock file maintenance flake.lock ([#461](https://github.com/krezh/kauth/issues/461)) ([2f52d58](https://github.com/krezh/kauth/commit/2f52d58396808aa9b312abc5d07073c5962b8ca6))
+* **nix:** lock file maintenance flake.lock ([#462](https://github.com/krezh/kauth/issues/462)) ([92964de](https://github.com/krezh/kauth/commit/92964de31118c930bef3578665f28b40bd539543))
+
 ## [0.5.0](https://github.com/krezh/kauth/compare/0.4.2...0.5.0) (2026-12-09)
 
 
