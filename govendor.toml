@@ -127,13 +127,13 @@ schema = 4
     go = "1.14"
     packages = ["github.com/jackc/pgservicefile"]
   [mod."github.com/jackc/pgx/v5"]
-    version = "v5.13.0"
-    hash = "sha256-+D8TzwWNqLYbysR1hB1uPYp5K8dewn0OfZKr0CNiU8k="
+    version = "v5.14.0"
+    hash = "sha256-LOa1+p8XZLZgskLZC6V3Ni3wMZHbRfqhU/O9CUKgvvQ="
     go = "1.25.0"
-    packages = ["github.com/jackc/pgx/v5", "github.com/jackc/pgx/v5/internal/iobufpool", "github.com/jackc/pgx/v5/internal/pgdatetime", "github.com/jackc/pgx/v5/internal/pgio", "github.com/jackc/pgx/v5/internal/sanitize", "github.com/jackc/pgx/v5/internal/stmtcache", "github.com/jackc/pgx/v5/pgconn", "github.com/jackc/pgx/v5/pgconn/ctxwatch", "github.com/jackc/pgx/v5/pgconn/internal/bgreader", "github.com/jackc/pgx/v5/pgproto3", "github.com/jackc/pgx/v5/pgtype", "github.com/jackc/pgx/v5/pgxpool"]
+    packages = ["github.com/jackc/pgx/v5", "github.com/jackc/pgx/v5/internal/connstring", "github.com/jackc/pgx/v5/internal/iobufpool", "github.com/jackc/pgx/v5/internal/pgdatetime", "github.com/jackc/pgx/v5/internal/pgio", "github.com/jackc/pgx/v5/internal/sanitize", "github.com/jackc/pgx/v5/internal/sqlscanner", "github.com/jackc/pgx/v5/internal/stmtcache", "github.com/jackc/pgx/v5/pgconn", "github.com/jackc/pgx/v5/pgconn/ctxwatch", "github.com/jackc/pgx/v5/pgconn/internal/bgreader", "github.com/jackc/pgx/v5/pgproto3", "github.com/jackc/pgx/v5/pgtype", "github.com/jackc/pgx/v5/pgxpool"]
   [mod."github.com/jackc/puddle/v2"]
-    version = "v2.2.3"
-    hash = "sha256-Owd1aL4aokaNhs9sQjHm4LapEvxwztY/Y6gurbKMZtY="
+    version = "v2.2.4"
+    hash = "sha256-wxAovsoT6PfpI06HNAAAV9QxYIMdGC+Zgni8DApriqI="
     go = "1.19"
     packages = ["github.com/jackc/puddle/v2", "github.com/jackc/puddle/v2/internal/genstack"]
   [mod."github.com/kr/text"]
@@ -226,7 +226,7 @@ schema = 4
     version = "v0.44.0"
     hash = "sha256-dTeEJZSwSLJ5jumnR+JjT4gSpXW6E22IxT0aCrcf2vQ="
     go = "1.26.0"
-    packages = ["golang.org/x/text/cases", "golang.org/x/text/internal", "golang.org/x/text/internal/language", "golang.org/x/text/internal/language/compact", "golang.org/x/text/internal/tag", "golang.org/x/text/language", "golang.org/x/text/runes", "golang.org/x/text/secure/bidirule", "golang.org/x/text/secure/precis", "golang.org/x/text/transform", "golang.org/x/text/unicode/bidi", "golang.org/x/text/unicode/norm", "golang.org/x/text/width"]
+    packages = ["golang.org/x/text/secure/bidirule", "golang.org/x/text/transform", "golang.org/x/text/unicode/bidi", "golang.org/x/text/unicode/norm"]
   [mod."golang.org/x/time"]
     version = "v0.16.0"
     hash = "sha256-OvekWcaTHMs5n3Img4EmYaORRgSmybBS+tObSnPqftY="
