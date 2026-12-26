@@ -1,5 +1,31 @@
 # Changelog
 
+## [0.6.0](https://github.com/krezh/kauth/compare/0.5.0...0.6.0) (2026-12-26)
+
+
+### ⚠ BREAKING CHANGES
+
+* **deps:** Update kubernetes monorepo (v0.37.4 ➔ v0.38.0) ([#467](https://github.com/krezh/kauth/issues/467))
+* **deps:** Update module golang.org/x/term (v0.48.0 ➔ v0.49.0) ([#457](https://github.com/krezh/kauth/issues/457))
+
+### Features
+
+* **deps:** Update kubernetes monorepo (v0.37.4 ➔ v0.38.0) ([#467](https://github.com/krezh/kauth/issues/467)) ([b25e57b](https://github.com/krezh/kauth/commit/b25e57b3a3b5b1180af2385c84fe6ad4237bd17f))
+* **deps:** update module github.com/jackc/pgx/v5 (v5.13.0 ➔ v5.14.0) ([#475](https://github.com/krezh/kauth/issues/475)) ([e9f634c](https://github.com/krezh/kauth/commit/e9f634c811bb7c8153d8f2a3318a88fb74534bc6))
+* **deps:** Update module golang.org/x/term (v0.48.0 ➔ v0.49.0) ([#457](https://github.com/krezh/kauth/issues/457)) ([3a853bc](https://github.com/krezh/kauth/commit/3a853bc0c906d9d1a244006a8a583152c80cc61a))
+
+
+### Miscellaneous Chores
+
+* **nix:** lock file maintenance flake.lock ([#460](https://github.com/krezh/kauth/issues/460)) ([c276eee](https://github.com/krezh/kauth/commit/c276eee2f20401053ab05d187788c4a542e52325))
+* **nix:** lock file maintenance flake.lock ([#461](https://github.com/krezh/kauth/issues/461)) ([2f52d58](https://github.com/krezh/kauth/commit/2f52d58396808aa9b312abc5d07073c5962b8ca6))
+* **nix:** lock file maintenance flake.lock ([#462](https://github.com/krezh/kauth/issues/462)) ([92964de](https://github.com/krezh/kauth/commit/92964de31118c930bef3578665f28b40bd539543))
+* **nix:** lock file maintenance flake.lock ([#466](https://github.com/krezh/kauth/issues/466)) ([98d76fa](https://github.com/krezh/kauth/commit/98d76fa93acb6286cdbdda801025abace1c46038))
+* **nix:** lock file maintenance flake.lock ([#468](https://github.com/krezh/kauth/issues/468)) ([4ad999a](https://github.com/krezh/kauth/commit/4ad999a26a15cf6037574a1782b5c193ccf6a3a6))
+* **nix:** lock file maintenance flake.lock ([#469](https://github.com/krezh/kauth/issues/469)) ([0eff3c7](https://github.com/krezh/kauth/commit/0eff3c7cc6e67c2e3c57682301bfac0c40a88cc4))
+* **nix:** lock file maintenance flake.lock ([#471](https://github.com/krezh/kauth/issues/471)) ([55d9822](https://github.com/krezh/kauth/commit/55d9822741a4f27228b09b26083bf17ab991968c))
+* **nix:** lock file maintenance flake.lock ([#476](https://github.com/krezh/kauth/issues/476)) ([26eb5e6](https://github.com/krezh/kauth/commit/26eb5e691e8cd510d85d9558040e742aff079d6c))
+
 ## [0.5.0](https://github.com/krezh/kauth/compare/0.4.2...0.5.0) (2026-12-09)
 
 
