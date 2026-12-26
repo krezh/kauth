@@ -5,7 +5,7 @@ go 1.27.0
 require (
 	charm.land/lipgloss/v2 v2.1.1
 	github.com/coreos/go-oidc/v3 v3.22.0
-	github.com/jackc/pgx/v5 v5.14.0
+	github.com/jackc/pgx/v5 v5.14.1
 	github.com/spf13/cobra v1.10.2
 	golang.org/x/oauth2 v0.38.0
 	golang.org/x/sync v0.25.0
