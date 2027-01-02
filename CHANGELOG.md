@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.6.1](https://github.com/krezh/kauth/compare/0.6.0...0.6.1) (2027-01-02)
+
+
+### Miscellaneous Chores
+
+* **nix:** lock file maintenance flake.lock ([#480](https://github.com/krezh/kauth/issues/480)) ([67c239c](https://github.com/krezh/kauth/commit/67c239cd0ec65933bfa6a931a1d2f0e67dd4826c))
+* **nix:** lock file maintenance flake.lock ([#482](https://github.com/krezh/kauth/issues/482)) ([3e6e9bf](https://github.com/krezh/kauth/commit/3e6e9bfb496ad4f474fb34c4e070cff04005cc27))
+* **nix:** lock file maintenance flake.lock ([#483](https://github.com/krezh/kauth/issues/483)) ([cddb617](https://github.com/krezh/kauth/commit/cddb6173d9b61c2a8741e4ed49d435cdd02e5045))
+
 ## [0.6.0](https://github.com/krezh/kauth/compare/0.5.0...0.6.0) (2026-12-29)
 
 
